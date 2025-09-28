@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Logistics Aggregator & Token — Landing v0</title>
+  <style>
+    :root{
+      --bg:#0d1117;
+      --panel:#161b22;
+      --panel-2:#21262d;
+      --text:#e6edf3;
+      --muted:#8b949e;
+      --brand:#58a6ff;
+      --accent:#2ea043;
+      --danger:#ff7b72;
+      --border:#30363d;
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0;padding:0;background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Inter,Arial,sans-serif;line-height:1.5}
+    a{color:var(--brand);text-decoration:none}
+    a:hover{text-decoration:underline}
+    .wrap{max-width:980px;margin:0 auto;padding:16px}
+    .card{background:var(--panel);border:1px solid var(--border);border-radius:12px;padding:20px;margin:12px 0}
+    h1,h2{margin:0 0 12px 0}
+    h1{font-size: clamp(28px, 5vw, 40px);}
+    h2{font-size: clamp(20px, 4vw, 28px);}
+    p{margin:8px 0}
+    .muted{color:var(--muted)}
+    .row{display:flex;gap:12px;flex-wrap:wrap}
+    .col{flex:1 1 280px}
+    .btns{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
+    .btn{display:inline-block;padding:10px 16px;border-radius:10px;border:1px solid var(--border);background:var(--panel-2);color:var(--text);font-weight:600}
+    .btn.primary{background:var(--brand);color:#0b1620;border-color:#1b4b7a}
+    .btn.ghost{background:transparent}
+    ul{margin:8px 0 0 18px}
+    .pill{display:inline-block;padding:6px 10px;border:1px solid var(--border);border-radius:999px;background:transparent;color:var(--muted);font-size:14px;margin:4px 8px 0 0}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px}
+    .footer{font-size:13px;text-align:center;color:var(--muted);padding:24px 0}
+    /* маленькие улучшения кликабельности на телефоне */
+    .btn, a, button{touch-action:manipulation}
+    .section-title{display:flex;align-items:center;gap:8px}
+    .section-title .dot{width:10px;height:10px;border-radius:50%;background:var(--brand);display:inline-block}
+    .hr{height:1px;background:var(--border);margin:12px 0}
+    .code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;background:#0b0f14;border:1px solid var(--border);padding:10px;border-radius:8px;color:#c9d1d9}
+    /* простая адаптивная таблица */
+    table{width:100%;border-collapse:collapse}
+    th,td{border:1px solid var(--border);padding:10px;text-align:left}
+    th{background:var(--panel-2)}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <!-- HERO -->
+    <section class="card" id="hero">
+      <div class="section-title"><span class="dot"></span><h1>Logistics Aggregator & Token</h1></div>
+      <p class="muted">Be part of the next wave in logistics &amp; DeFi</p>
+      <div class="btns">
+        <a class="btn primary" href="#" id="cta-join">Join as Investor</a>
+        <a class="btn" href="#onepager">Open One‑pager</a>
+        <a class="btn ghost" href="#socials">Telegram</a>
+      </div>
+      <div class="hr"></div>
+      <div class="row">
+        <div class="col">
+          <p><strong>Utility token</strong> on Solana connected with a real‑world logistics aggregator.</p>
+          <p>USDT rewards to stakers from <b>real commissions</b>, plus deflationary <b>buybacks (0.3% on‑chain)</b>.</p>
+        </div>
+        <div class="col">
+          <span class="pill">Supply: 100M</span>
+          <span class="pill">APR: 15–30% (first 6 mo)</span>
+          <span class="pill">Aggregator Fee: 7%</span>
+          <span class="pill">On‑chain: 0.3% → buybacks</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- VALUE PROP -->
+    <section class="card" id="value">
+      <div class="section-title"><span class="dot"></span><h2>Value Proposition</h2></div>
+      <div class="grid">
+        <div class="col">
+          <p class="muted">Problem</p>
+          <ul>
+            <li>Fragmented logistics market</li>
+            <li>High fees, low trust</li>
+            <li>No unified app from vans to fuel carriers</li>
+          </ul>
+        </div>
+        <div class="col">
+          <p class="muted">Solution</p>
+          <ul>
+            <li>Aggregator app + website</li>
+            <li>Escrow‑like secure deal, tracking, ratings</li>
+            <li>Utility token with USDT rewards from fees</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- TOKENOMICS -->
+    <section class="card" id="tokenomics">
+      <div class="section-title"><span class="dot"></span><h2>Tokenomics</h2></div>
+      <p>100M total supply — balanced distribution for launch.</p>
+      <div class="grid">
+        <div class="col">
+          <table>
+            <thead><tr><th>Category</th><th>Allocation</th></tr></thead>
+            <tbody>
+              <tr><td>Liquidity / Listing</td><td>20% (20M)</td></tr>
+              <tr><td>Team &amp; Co‑founders</td><td>20% (20M)</td></tr>
+              <tr><td>Marketing &amp; Partnerships</td><td>20% (20M)</td></tr>
+              <tr><td>Development</td><td>15% (15M)</td></tr>
+              <tr><td>Rewards Initial</td><td>15% (15M)</td></tr>
+              <tr><td>Reserve Pool</td><td>10% (10M)</td></tr>
+            </tbody>
+          </table>
+          <p class="muted">Team vesting: <b>2y</b>, cliff <b>3m</b>, linear. Rewards APR target: <b>15–30%</b> for 6 months pre‑aggregator.</p>
+        </div>
+        <div class="col">
+          <div class="code">
+            <b>Commissions Flow</b><br/>
+            Aggregator Fee 7% → 30% to stakers (USDT), 70% ops<br/>
+            On‑chain Fee 0.3% → 100% buybacks (deflationary)
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ROADMAP -->
+    <section class="card" id="roadmap">
+      <div class="section-title"><span class="dot"></span><h2>Roadmap</h2></div>
+      <ul>
+        <li><b>Q4 2025</b>: Token launch, liquidity, initial marketing</li>
+        <li><b>Q1 2026</b>: Aggregator MVP</li>
+        <li><b>Q2 2026</b>: First USDT rewards from aggregator fees</li>
+        <li><b>Q3 2026</b>: Scaling partnerships &amp; expansion</li>
+      </ul>
+    </section>
+
+    <!-- FAQ -->
+    <section class="card" id="faq">
+      <div class="section-title"><span class="dot"></span><h2>FAQ</h2></div>
+      <p><b>What is the token?</b><br/><span class="muted">Utility token that grants access to staking and ecosystem participation.</span></p>
+      <p><b>How are rewards paid?</b><br/><span class="muted">In USDT, directly from aggregator commissions (30% of 7% fee).</span></p>
+      <p><b>How do buybacks work?</b><br/><span class="muted">0.3% on‑chain fee is fully directed to market buybacks (deflationary pressure).</span></p>
+    </section>
+
+    <!-- FOOTER / CONTACTS -->
+    <section class="card" id="socials">
+      <div class="section-title"><span class="dot"></span><h2>Get in touch</h2></div>
+      <div class="btns">
+        <a class="btn primary" href="#" target="_blank" rel="noopener">Telegram</a>
+        <a class="btn" href="#" target="_blank" rel="noopener">X (Twitter)</a>
+        <a class="btn ghost" href="mailto:founders@example.com">Email</a>
+      </div>
+    </section>
+
+    <div class="footer">© 2025 Logistics Aggregator & Token — Utility token model</div>
+  </div>
+</body>
+</html>
